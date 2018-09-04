@@ -19,6 +19,7 @@ To assist in analysing and understanding the images provided, they have been bro
 1. **Previous Training images**:  Reasonably confident the labels are correct.  May contain some larger land parcel images
 2. **Industrial sites**: These are generally large land parcels and can have large PV installations.  There may be some incorrectly labelled images.
 3. **Additional training images**: An additional set of labelled data has been provided to increase the training set, but there may be some incorrectly labelled images. Generally these are urban land parcels.
+
 The groups of images are described in the Data page. 
 
 # Optional Challenges
