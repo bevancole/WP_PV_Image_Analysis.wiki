@@ -1,6 +1,6 @@
 Welcome to the Western Power "PV Image Analysis" challenge
 
-### *** Test data will be available via this page from Monday 10th September  ***
+### *** Images for this challenge are going through final review (14/9).  Check back in the next few days.  ***
 
 # Introduction
 The objective of this challenge is to define a model that can accurately predict whether a land parcel has PV (Photovoltaic) panels installed or not.
