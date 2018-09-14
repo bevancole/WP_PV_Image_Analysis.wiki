@@ -5,15 +5,6 @@ Welcome to the Western Power "PV Image Analysis" challenge
 # Introduction
 The objective of this challenge is to define a model that can accurately predict whether a land parcel has PV (Photovoltaic) panels installed or not.
 
-![Residential PV system (3500w, installed 09/06/2011, ~20 panels)](       WP_PV_Image_Analysis/images/ 000012     3500       20   09062011_cropped.jpg     )
-![Settings Window](https://raw.github.com/bevancole/wp_pv_image_analysis/images/'000012 3500 20 09062011_cropped.jpg')
-
-![]("https://raw.github.com/bevancole/wp_pv_image_analysis/images/000012 3500 20 09062011_cropped.jpg")
-
-![Image 1](https://raw.github.com/bevancole/wp_pv_image_analysis/images/100002_cropped.jpg)
-
-https://raw.github.com/bevancole/wp_pv_image_analysis/images/100002_cropped.jpg
-
 While Western Power has already used a model to help identify PV systems that were not in our records, improving this model may identify more systems that were previously missed.  In addition, we have a number of business problems in the pipeline that may benefit from some image analysis. 
 
 There are a few optional challenges that are described further below.
